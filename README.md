@@ -9,7 +9,7 @@
 </a>
 &nbsp;
 <a href="https://live.thomiansmedia.us">
-  <img src="https://img.shields.io/badge/Thomians'_Media-Production-EFECE4?style=flat-square&labelColor=08080A" alt="Thomians Media" />
+  <img src="https://img.shields.io/badge/Thomians_Media-Production_live-D4AF37?style=flat-square&labelColor=08080A" alt="Thomians Media" />
 </a>
 &nbsp;
 <a href="https://wa.me/94703453067">
