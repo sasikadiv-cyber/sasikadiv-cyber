@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Sasika Randunuge — Web Developer, UI/UX & Graphic Designer" width="100%" />
+<img src="./assets/banner-light.svg" alt="Sasika Randunuge — Web Developer, UI/UX & Graphic Designer" width="100%" />
 
 <br />
 
