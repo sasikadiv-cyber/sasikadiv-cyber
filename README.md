@@ -20,7 +20,7 @@
 
 <br />
 
-I design and build websites from Kandy — the interface and the code behind it.
+I design and build websites — the interface and the code behind it.
 Self-taught since 2020, working with React, TypeScript and Tailwind, and AI as
 part of the process. Most of what I know came from shipping things and fixing
 what broke.
@@ -105,6 +105,6 @@ order and stock management, and an admin panel.
 
 <br /><br />
 
-<sub>Kandy, Sri Lanka · Open to freelance and client work</sub>
+<sub>Building for the web since 2020 · Open to freelance and client work</sub>
 
 </div>
